@@ -95,8 +95,8 @@ importers:
         version: 2.10.1
     devDependencies:
       oceanic.js:
-        specifier: 1.15.0
-        version: 1.15.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
+        specifier: 1.16.0
+        version: 1.16.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
       tsdown:
         specifier: 0.23.8
         version: 0.23.8(typescript@6.0.3)
@@ -2009,12 +2009,12 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  oceanic.js@1.15.0:
-    resolution: {integrity: sha512-RV1ezHnMzxDxGCkzKpbhHxYOWo6ZHOjTFYOXhxCyIU1mI3Xj01NT+djwJkOiUCekd8k9ciFnpKRs7ckXuLbzwg==}
-    engines: {node: '>=18.13.0'}
+  oceanic.js@1.16.0:
+    resolution: {integrity: sha512-zzSBkh7yKebV0FRMJMplF7fMHZSGnGlvJnxk2R1dMVvC9jS538zckoBPqfdZy0EmegiMy4AOELrqS7ovVRyGcA==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
       erlpack: ^0.1.4
-      pako: ^2.1.0
+      pako: ^3.0.0
       zlib-sync: ^0.1.10
       zstd-napi: ^0.0.12
     peerDependenciesMeta:
@@ -2773,6 +2773,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   xtend@4.0.2:
     resolution: {integrity: sha512-LKYU1iAXJXUgAXn9URjiu+MWhyUXHsvfp7mcuYm9dSUKK0/CjtrUwFAxD82/mCWbtLsGjFIad0wIsod4zrTAEQ==}
     engines: {node: '>=0.4'}
@@ -2975,7 +2987,7 @@ snapshots:
       discord-api-types: 0.38.59
       prism-media: 1.3.5
       tslib: 2.9.1
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@discordjs/opus'
       - '@emnapi/core'
@@ -4593,10 +4605,10 @@ snapshots:
 
   obug@3.0.0: {}
 
-  oceanic.js@1.15.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2):
+  oceanic.js@1.16.0(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2):
     dependencies:
       tslib: 2.9.1
-      ws: 8.23.0
+      ws: 8.23.1
     optionalDependencies:
       '@discordjs/voice': 0.19.2(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)
     transitivePeerDependencies:
@@ -5249,6 +5261,8 @@ snapshots:
       strip-ansi: 7.2.0
 
   ws@8.23.0: {}
+
+  ws@8.23.1: {}
 
   xtend@4.0.2: {}
 

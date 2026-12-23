@@ -12,8 +12,8 @@ importers:
         specifier: 4.6.7
         version: 4.6.7(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
       '@anolilab/semantic-release-pnpm':
-        specifier: 8.1.38
-        version: 8.1.38(json5@2.2.3)(supports-color@7.2.0)
+        specifier: 8.1.39
+        version: 8.1.39(json5@2.2.3)(supports-color@7.2.0)
       '@semantic-release/changelog':
         specifier: 7.0.0
         version: 7.0.0(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))
@@ -130,8 +130,8 @@ packages:
     resolution: {integrity: sha512-Q49MZwXkhcVFRsmF02ugOCa7eBnt6kCCk+6aUlcWo0Tz/t6HbvGffVihHKYYR2n8ErncLF1XGFPoNQIPJvICcw==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
-  '@anolilab/semantic-release-pnpm@8.1.38':
-    resolution: {integrity: sha512-bBna/aGDFTP210DD0bTkRiTwTXLzuf5totOotwdtwpcMYzDehrnxue8sHYyxcoPGb4PvvmpVAoiHukQaiNhkcA==}
+  '@anolilab/semantic-release-pnpm@8.1.39':
+    resolution: {integrity: sha512-JmxehIZlGLdfsrMvSypqyDyzYuBQyrJJLPRg5mEdbxNMMnKmBjiF2WzLMnSDHKVCOIcnsXg+P33rcscAFtp8mQ==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
   '@antfu/install-pkg@2.1.0':
@@ -877,28 +877,6 @@ packages:
       smol-toml:
         optional: true
 
-  '@visulima/fs@7.0.1':
-    resolution: {integrity: sha512-lq+QZdatF55+O7DAmep48ofgE3+k9zVndXXHTlU1sz1Ps2RG1lw5+aPcG+1ty18mjy32lOMAzVk4qk1/Ygg0JQ==}
-    engines: {node: ^22.14.0 || >=24.10.0}
-    os: [darwin, linux, win32]
-    peerDependencies:
-      '@visulima/yaml': 2.0.0
-      ini: ^7.0.0
-      json5: ^2.2.3
-      jsonc-parser: ^3.3.1
-      smol-toml: ^1.8.1
-    peerDependenciesMeta:
-      '@visulima/yaml':
-        optional: true
-      ini:
-        optional: true
-      json5:
-        optional: true
-      jsonc-parser:
-        optional: true
-      smol-toml:
-        optional: true
-
   '@visulima/fs@7.0.3':
     resolution: {integrity: sha512-G6g1xPiLenilFA5npS9HhY58yVI9wFNCiCNlnjmU73+/K9gH5GuDRNNEz4vIa1bqHjl8hm4EX90KBlo2k6eyXw==}
     engines: {node: ^22.14.0 || >=24.10.0}
@@ -933,11 +911,6 @@ packages:
 
   '@visulima/path@4.0.0':
     resolution: {integrity: sha512-M9cTzZNtTbOl975YAgUzzzwg9xOMqqC2Y2Jy1uFDQufK0sBNgbFnvR0o14jIfNDxACXyhEN3DSuFa4W7U7Hf2g==}
-    engines: {node: ^22.14.0 || >=24.10.0}
-    os: [darwin, linux, win32]
-
-  '@visulima/path@5.0.0':
-    resolution: {integrity: sha512-4OBtMLJYmAWPHMxqpC2yijvdq1DLyX8aiG5H/qQLBHaeh7H2vCDGamXGA3hi9zvcA7NULAXpgLjQIHHgt5p1eQ==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
 
@@ -2896,12 +2869,12 @@ snapshots:
       ini: 7.0.0
       ts-deepmerge: 8.0.0
 
-  '@anolilab/semantic-release-pnpm@8.1.38(json5@2.2.3)(supports-color@7.2.0)':
+  '@anolilab/semantic-release-pnpm@8.1.39(json5@2.2.3)(supports-color@7.2.0)':
     dependencies:
       '@actions/core': 3.0.1
       '@anolilab/rc': 4.0.10
       '@semantic-release/error': 4.0.0
-      '@visulima/fs': 7.0.1(ini@7.0.0)(json5@2.2.3)
+      '@visulima/fs': 7.0.3(ini@7.0.0)(json5@2.2.3)
       '@visulima/package': 5.0.43(ini@7.0.0)
       '@visulima/path': 3.1.0
       debug: 4.4.3(supports-color@7.2.0)
@@ -3651,13 +3624,6 @@ snapshots:
       ini: 7.0.0
       json5: 2.2.3
 
-  '@visulima/fs@7.0.1(ini@7.0.0)(json5@2.2.3)':
-    dependencies:
-      '@visulima/path': 5.0.0
-    optionalDependencies:
-      ini: 7.0.0
-      json5: 2.2.3
-
   '@visulima/fs@7.0.3(ini@7.0.0)(json5@2.2.3)':
     dependencies:
       '@visulima/path': 5.0.1
@@ -3681,8 +3647,6 @@ snapshots:
   '@visulima/path@3.1.0': {}
 
   '@visulima/path@4.0.0': {}
-
-  '@visulima/path@5.0.0': {}
 
   '@visulima/path@5.0.1': {}
 

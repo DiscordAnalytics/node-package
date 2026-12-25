@@ -12,8 +12,8 @@ importers:
         specifier: 4.6.7
         version: 4.6.7(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
       '@anolilab/semantic-release-pnpm':
-        specifier: 8.1.39
-        version: 8.1.39(json5@2.2.3)(supports-color@7.2.0)
+        specifier: 8.1.40
+        version: 8.1.40(json5@2.2.3)(supports-color@7.2.0)
       '@semantic-release/changelog':
         specifier: 7.0.0
         version: 7.0.0(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))
@@ -130,8 +130,8 @@ packages:
     resolution: {integrity: sha512-Q49MZwXkhcVFRsmF02ugOCa7eBnt6kCCk+6aUlcWo0Tz/t6HbvGffVihHKYYR2n8ErncLF1XGFPoNQIPJvICcw==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
-  '@anolilab/semantic-release-pnpm@8.1.39':
-    resolution: {integrity: sha512-JmxehIZlGLdfsrMvSypqyDyzYuBQyrJJLPRg5mEdbxNMMnKmBjiF2WzLMnSDHKVCOIcnsXg+P33rcscAFtp8mQ==}
+  '@anolilab/semantic-release-pnpm@8.1.40':
+    resolution: {integrity: sha512-SNZnF4YZwc0b17EnpLh2QacI7c0q97pit+WoqA+kvMWkV79Iav32RUYPC/RjYpKYVm95dB3gcr2NkBu1LWUyJw==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
   '@antfu/install-pkg@2.1.0':
@@ -1912,6 +1912,10 @@ packages:
     resolution: {integrity: sha512-la34cHOCAT6itNOYCvPi40XP8r0y6OHuNkooOfnfFUHdgy5MBw665qq5xsuS02AEC7WPQvhwvb7E9PI1gipplw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
+  normalize-url@10.0.0:
+    resolution: {integrity: sha512-aZEiiOP3lVdNrCCdPELWvJHbjJjoPfbWRLPAZLSsGA6l4ckvPmZSB+uX6JB4QQu33SeXCsd6v75jKivr43n/EQ==}
+    engines: {node: '>=22'}
+
   normalize-url@9.0.1:
     resolution: {integrity: sha512-ARftfC5HdUNu9jJeL8pHj8debUIHA2b91FizCoMzY4lG6dDX13jdvTK0TBe24IBDRf2HvJSzzwEPvmbkQWHRSg==}
     engines: {node: '>=20'}
@@ -2869,7 +2873,7 @@ snapshots:
       ini: 7.0.0
       ts-deepmerge: 8.0.0
 
-  '@anolilab/semantic-release-pnpm@8.1.39(json5@2.2.3)(supports-color@7.2.0)':
+  '@anolilab/semantic-release-pnpm@8.1.40(json5@2.2.3)(supports-color@7.2.0)':
     dependencies:
       '@actions/core': 3.0.1
       '@anolilab/rc': 4.0.10
@@ -2882,7 +2886,7 @@ snapshots:
       env-ci: 11.2.0
       execa: 10.2.1
       ini: 7.0.0
-      normalize-url: 9.0.1
+      normalize-url: 10.0.0
       registry-auth-token: 5.1.1
       semver: 7.8.6
     transitivePeerDependencies:
@@ -4578,6 +4582,8 @@ snapshots:
       hosted-git-info: 10.1.1
       semver: 7.8.6
       validate-npm-package-license: 3.0.4
+
+  normalize-url@10.0.0: {}
 
   normalize-url@9.0.1: {}
 

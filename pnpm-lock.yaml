@@ -10,10 +10,10 @@ importers:
     devDependencies:
       '@anolilab/multi-semantic-release':
         specifier: 4.6.8
-        version: 4.6.8(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
+        version: 4.6.8(@visulima/yaml@2.0.0)(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
       '@anolilab/semantic-release-pnpm':
-        specifier: 8.1.40
-        version: 8.1.40(json5@2.2.3)(supports-color@7.2.0)
+        specifier: 8.1.41
+        version: 8.1.41(@visulima/yaml@2.0.0)(json5@2.2.3)(supports-color@7.2.0)
       '@semantic-release/changelog':
         specifier: 7.0.0
         version: 7.0.0(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))
@@ -126,12 +126,12 @@ packages:
     peerDependencies:
       semantic-release: '>=24.2.9'
 
-  '@anolilab/rc@4.0.10':
-    resolution: {integrity: sha512-Q49MZwXkhcVFRsmF02ugOCa7eBnt6kCCk+6aUlcWo0Tz/t6HbvGffVihHKYYR2n8ErncLF1XGFPoNQIPJvICcw==}
+  '@anolilab/rc@4.0.11':
+    resolution: {integrity: sha512-8mT1NZOX6JJKjvutFtWrOi5CINaDTKf6OCacygX4xjmwVnk2bqrqK+akxvRGCxLfO72k/BWPhF43sw61h1h1Yw==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
-  '@anolilab/semantic-release-pnpm@8.1.40':
-    resolution: {integrity: sha512-SNZnF4YZwc0b17EnpLh2QacI7c0q97pit+WoqA+kvMWkV79Iav32RUYPC/RjYpKYVm95dB3gcr2NkBu1LWUyJw==}
+  '@anolilab/semantic-release-pnpm@8.1.41':
+    resolution: {integrity: sha512-KW1j0hI47NZiBEYzHjI8z6cccdjZFMpmaCUc/ULUh+jVn/yFu95ewYLXLKHd/mTSWD5f49WnsMd1kKPqIQ+nhA==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
   '@antfu/install-pkg@2.1.0':
@@ -855,28 +855,6 @@ packages:
     resolution: {integrity: sha512-e9PamQeZQ8a69fJwJ4jX18GIGFUgnax2uKBVWJlXznN7wJI8crevWDo3hKIDE5Yw9MAwlb7ICG/uV3DAq4EfsQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@visulima/fs@6.1.0':
-    resolution: {integrity: sha512-t+yQaST3uNKYOW3ekZ4wD5jHteDZURiBUu5M3YXoVSNqciTMBpbIsugQlw1TqdIs3cU67uYU65qEQ78IHnGjRA==}
-    engines: {node: ^22.14.0 || >=24.10.0}
-    os: [darwin, linux, win32]
-    peerDependencies:
-      '@visulima/yaml': 1.0.0
-      ini: ^7.0.0
-      json5: ^2.2.3
-      jsonc-parser: ^3.3.1
-      smol-toml: ^1.8.1
-    peerDependenciesMeta:
-      '@visulima/yaml':
-        optional: true
-      ini:
-        optional: true
-      json5:
-        optional: true
-      jsonc-parser:
-        optional: true
-      smol-toml:
-        optional: true
-
   '@visulima/fs@7.0.3':
     resolution: {integrity: sha512-G6g1xPiLenilFA5npS9HhY58yVI9wFNCiCNlnjmU73+/K9gH5GuDRNNEz4vIa1bqHjl8hm4EX90KBlo2k6eyXw==}
     engines: {node: ^22.14.0 || >=24.10.0}
@@ -899,8 +877,8 @@ packages:
       smol-toml:
         optional: true
 
-  '@visulima/package@5.0.43':
-    resolution: {integrity: sha512-4uGq87bp1ZJ751bMomGx3njMrpOoGcgMer8BZxejRHZSvd9Sm4iVna59yCqxp/Ikx9E8kmFgbGjDWGrvgEJiKw==}
+  '@visulima/package@6.0.3':
+    resolution: {integrity: sha512-twocd1uyEj5LYlQZ3M+0aiCKLG7VWKuYraTvDabD02FYcNCOMo39219ymoAkOQmHiubRz66JlBMzmV7E9uXWgQ==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
 
@@ -909,18 +887,13 @@ packages:
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
 
-  '@visulima/path@4.0.0':
-    resolution: {integrity: sha512-M9cTzZNtTbOl975YAgUzzzwg9xOMqqC2Y2Jy1uFDQufK0sBNgbFnvR0o14jIfNDxACXyhEN3DSuFa4W7U7Hf2g==}
-    engines: {node: ^22.14.0 || >=24.10.0}
-    os: [darwin, linux, win32]
-
   '@visulima/path@5.0.1':
     resolution: {integrity: sha512-SkjjMmf3gwWuFrNZH/WEwxJ/WrlU3R2R9lRuRO4eDqHo6bXqM6OYakK2VNocLM5i3RkSwNMs/VZKg5F5RwnJZg==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
 
-  '@visulima/yaml@1.0.0':
-    resolution: {integrity: sha512-06obI/5zlKRjScekXqHTtF06S5peqHE9J3AmEthJ5b40a4FuJAysbOJ9EVyznTpOVmy3IvL8cZu3QiNpgF/cbg==}
+  '@visulima/yaml@2.0.0':
+    resolution: {integrity: sha512-4/JYuxyzAhHmoI49qBqQ60WkX7mjUiNYv2Z4WvIaV6iVdNjLwq2Xq8MmF/bWagb4aDo4oQg6Uhenv4woItkmAg==}
     engines: {node: ^22.14.0 || >=24.10.0}
 
   '@vitest/coverage-v8@5.1.2':
@@ -1215,6 +1188,10 @@ packages:
   detect-indent@7.0.2:
     resolution: {integrity: sha512-y+8xyqdGLL+6sh0tVeHcfP/QDd8gUgbasolJJpY7NgeQGSZ739bDtSiaiDgtoicy+mtYB81dKLxO9xRhCyIB3A==}
     engines: {node: '>=12.20'}
+
+  detect-indent@8.0.0:
+    resolution: {integrity: sha512-HlWK0LJsJgrcP7DRpdg4mSOIIOdmPKMBOWlY0fzdcOsGs7DyMgxSwQyshf3ULxaX9te++IFCIVxQKSTL88zQOg==}
+    engines: {node: '>=22'}
 
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
@@ -2846,10 +2823,10 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@anolilab/multi-semantic-release@4.6.8(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)':
+  '@anolilab/multi-semantic-release@4.6.8(@visulima/yaml@2.0.0)(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)':
     dependencies:
       '@semrel-extra/topo': 1.14.2
-      '@visulima/fs': 7.0.3(ini@7.0.0)(json5@2.2.3)
+      '@visulima/fs': 7.0.3(@visulima/yaml@2.0.0)(ini@7.0.0)(json5@2.2.3)
       '@visulima/path': 3.1.0
       cosmiconfig: 10.0.1
       debug: 4.4.3(supports-color@7.2.0)
@@ -2872,21 +2849,21 @@ snapshots:
       - smol-toml
       - supports-color
 
-  '@anolilab/rc@4.0.10':
+  '@anolilab/rc@4.0.11':
     dependencies:
       ini: 7.0.0
       ts-deepmerge: 8.0.0
 
-  '@anolilab/semantic-release-pnpm@8.1.40(json5@2.2.3)(supports-color@7.2.0)':
+  '@anolilab/semantic-release-pnpm@8.1.41(@visulima/yaml@2.0.0)(json5@2.2.3)(supports-color@7.2.0)':
     dependencies:
       '@actions/core': 3.0.1
-      '@anolilab/rc': 4.0.10
+      '@anolilab/rc': 4.0.11
       '@semantic-release/error': 4.0.0
-      '@visulima/fs': 7.0.3(ini@7.0.0)(json5@2.2.3)
-      '@visulima/package': 5.0.43(ini@7.0.0)
-      '@visulima/path': 3.1.0
+      '@visulima/fs': 7.0.3(@visulima/yaml@2.0.0)(ini@7.0.0)(json5@2.2.3)
+      '@visulima/package': 6.0.3(ini@7.0.0)
+      '@visulima/path': 5.0.1
       debug: 4.4.3(supports-color@7.2.0)
-      detect-indent: 7.0.2
+      detect-indent: 8.0.0
       env-ci: 11.2.0
       execa: 10.2.1
       ini: 7.0.0
@@ -3624,27 +3601,20 @@ snapshots:
       '@typescript-eslint/types': 8.77.0
       eslint-visitor-keys: 5.0.1
 
-  '@visulima/fs@6.1.0(@visulima/yaml@1.0.0)(ini@7.0.0)(json5@2.2.3)':
-    dependencies:
-      '@visulima/path': 4.0.0
-    optionalDependencies:
-      '@visulima/yaml': 1.0.0
-      ini: 7.0.0
-      json5: 2.2.3
-
-  '@visulima/fs@7.0.3(ini@7.0.0)(json5@2.2.3)':
+  '@visulima/fs@7.0.3(@visulima/yaml@2.0.0)(ini@7.0.0)(json5@2.2.3)':
     dependencies:
       '@visulima/path': 5.0.1
     optionalDependencies:
+      '@visulima/yaml': 2.0.0
       ini: 7.0.0
       json5: 2.2.3
 
-  '@visulima/package@5.0.43(ini@7.0.0)':
+  '@visulima/package@6.0.3(ini@7.0.0)':
     dependencies:
       '@antfu/install-pkg': 2.1.0
-      '@visulima/fs': 6.1.0(@visulima/yaml@1.0.0)(ini@7.0.0)(json5@2.2.3)
-      '@visulima/path': 4.0.0
-      '@visulima/yaml': 1.0.0
+      '@visulima/fs': 7.0.3(@visulima/yaml@2.0.0)(ini@7.0.0)(json5@2.2.3)
+      '@visulima/path': 5.0.1
+      '@visulima/yaml': 2.0.0
       json5: 2.2.3
       normalize-package-data: 9.0.0
     transitivePeerDependencies:
@@ -3654,11 +3624,9 @@ snapshots:
 
   '@visulima/path@3.1.0': {}
 
-  '@visulima/path@4.0.0': {}
-
   '@visulima/path@5.0.1': {}
 
-  '@visulima/yaml@1.0.0': {}
+  '@visulima/yaml@2.0.0': {}
 
   '@vitest/coverage-v8@5.1.2(vitest@5.1.2)':
     dependencies:
@@ -3923,6 +3891,8 @@ snapshots:
   defu@6.1.7: {}
 
   detect-indent@7.0.2: {}
+
+  detect-indent@8.0.0: {}
 
   detect-libc@2.1.2: {}
 

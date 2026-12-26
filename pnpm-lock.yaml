@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@anolilab/multi-semantic-release':
-        specifier: 4.6.8
-        version: 4.6.8(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
+        specifier: 4.6.9
+        version: 4.6.9(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
       '@anolilab/semantic-release-pnpm':
         specifier: 8.1.40
         version: 8.1.40(json5@2.2.3)(supports-color@7.2.0)
@@ -118,8 +118,8 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@anolilab/multi-semantic-release@4.6.8':
-    resolution: {integrity: sha512-L+Qnu4YEaIMui/5F8ZW7cWKmOh3o3E/K30lvxSnHyq3pr2xN3e999o/toDoQAlG17RCKirlORWFDeJLxAwCvAg==}
+  '@anolilab/multi-semantic-release@4.6.9':
+    resolution: {integrity: sha512-+haKDLVjeo2Rp3mbvyvrjbPDG6s01Os2cuqgo+XfR8Eor5IX6hB7KMA60otMMwKXq7gMv70PT+jwhKmrngotqg==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
     hasBin: true
@@ -1215,6 +1215,10 @@ packages:
   detect-indent@7.0.2:
     resolution: {integrity: sha512-y+8xyqdGLL+6sh0tVeHcfP/QDd8gUgbasolJJpY7NgeQGSZ739bDtSiaiDgtoicy+mtYB81dKLxO9xRhCyIB3A==}
     engines: {node: '>=12.20'}
+
+  detect-indent@8.0.0:
+    resolution: {integrity: sha512-HlWK0LJsJgrcP7DRpdg4mSOIIOdmPKMBOWlY0fzdcOsGs7DyMgxSwQyshf3ULxaX9te++IFCIVxQKSTL88zQOg==}
+    engines: {node: '>=22'}
 
   detect-libc@2.1.2:
     resolution: {integrity: sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==}
@@ -2846,14 +2850,14 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@anolilab/multi-semantic-release@4.6.8(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)':
+  '@anolilab/multi-semantic-release@4.6.9(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)':
     dependencies:
       '@semrel-extra/topo': 1.14.2
       '@visulima/fs': 7.0.3(ini@7.0.0)(json5@2.2.3)
-      '@visulima/path': 3.1.0
+      '@visulima/path': 5.0.1
       cosmiconfig: 10.0.1
       debug: 4.4.3(supports-color@7.2.0)
-      detect-indent: 7.0.2
+      detect-indent: 8.0.0
       execa: 10.2.1
       git-log-parser: 1.2.1
       lodash-es: 4.18.1
@@ -3923,6 +3927,8 @@ snapshots:
   defu@6.1.7: {}
 
   detect-indent@7.0.2: {}
+
+  detect-indent@8.0.0: {}
 
   detect-libc@2.1.2: {}
 

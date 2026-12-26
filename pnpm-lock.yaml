@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@anolilab/multi-semantic-release':
-        specifier: 4.6.7
-        version: 4.6.7(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
+        specifier: 4.6.8
+        version: 4.6.8(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)
       '@anolilab/semantic-release-pnpm':
         specifier: 8.1.40
         version: 8.1.40(json5@2.2.3)(supports-color@7.2.0)
@@ -118,8 +118,8 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@anolilab/multi-semantic-release@4.6.7':
-    resolution: {integrity: sha512-XUzIUd0IrHUX8KCIJJXxPMOBrNwTH0LAi890Z4Sy317CailbGOdPUwL+bXZel5ahFGXtR3BrF5+ovsfBoRbKqA==}
+  '@anolilab/multi-semantic-release@4.6.8':
+    resolution: {integrity: sha512-L+Qnu4YEaIMui/5F8ZW7cWKmOh3o3E/K30lvxSnHyq3pr2xN3e999o/toDoQAlG17RCKirlORWFDeJLxAwCvAg==}
     engines: {node: ^22.14.0 || >=24.10.0}
     os: [darwin, linux, win32]
     hasBin: true
@@ -656,8 +656,8 @@ packages:
     peerDependencies:
       semantic-release: '>=20.1.0'
 
-  '@semrel-extra/topo@1.14.1':
-    resolution: {integrity: sha512-V7hlOQoBXgqLSa4ai9S0LGOO7cKTqRu5dh0T83xfE+VqZQmDkuRm956ooJ2/M8y62kWIxS2VEfePnEoB74x6fg==}
+  '@semrel-extra/topo@1.14.2':
+    resolution: {integrity: sha512-hmzt8ZMptbyaf+QDbYRXtO4+febOb4Uf9bIAfsW3XosJDa2Ucum3QytW+ogaI1+m9SiCxuNJbLIhjidSH4RFuA==}
 
   '@simple-libs/stream-utils@1.2.0':
     resolution: {integrity: sha512-KxXvfapcixpz6rVEB6HPjOUZT22yN6v0vI0urQSk1L8MlEWPDFCZkhw2xmkyoTGYeFw7tWTZd7e3lVzRZRN/EA==}
@@ -2481,8 +2481,8 @@ packages:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
 
-  toposource@1.2.0:
-    resolution: {integrity: sha512-sb8zWvXUWJ+jqnHM/+ud7muOT3wi0lVL/DFHH+CxTViSngzhRrIm8nensUOcxuLUNAMdsfE9DxZjLX3GhCTJKg==}
+  toposource@1.2.2:
+    resolution: {integrity: sha512-sJ8fFfFduWGjaL67VSG8f3NtR/tTcU6EPBDzDNWi6BKkFeDnpgJalQLV3bwdSPV8iRMd3rdyUsHr2sReEXV7cw==}
 
   traverse@0.6.8:
     resolution: {integrity: sha512-aXJDbk6SnumuaZSANd21XAo15ucCDE38H4fkqiGsc3MhCK+wOlZvLP9cB/TvpHT0mOyWgC4Z8EwRlzqYSUzdsA==}
@@ -2807,6 +2807,10 @@ packages:
     resolution: {integrity: sha512-9OpKOLeaoNFecEp7P6iYbzze/5CqWoH7N3SMs/6y1XF4nMvFMspEGZzJ6uFi9MmQwXhyzqYoSEKO3tvA3Z/o2w==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
+  yargs@18.2.1:
+    resolution: {integrity: sha512-0jkW1G4tKoGBS83KX29iv8yjnnfWi2mpl/llURSvX+ldzzowcb7yfhGNWtoInymcYjRSqh1n/ZfcuJZoc/fZfQ==}
+    engines: {node: ^20.19.0 || ^22.12.0 || >=23}
+
   yocto-queue@0.1.0:
     resolution: {integrity: sha512-rVksvsnNCdJ/ohGc6xgPwyN8eheCxsiLM8mxuE/t/mOVqJewPuO1miLpTHQiRgTKCLexL4MeAFVagts7HmNZ2Q==}
     engines: {node: '>=10'}
@@ -2842,9 +2846,9 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@anolilab/multi-semantic-release@4.6.7(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)':
+  '@anolilab/multi-semantic-release@4.6.8(ini@7.0.0)(json5@2.2.3)(semantic-release@25.0.9(supports-color@7.2.0)(typescript@6.0.3))(supports-color@7.2.0)':
     dependencies:
-      '@semrel-extra/topo': 1.14.1
+      '@semrel-extra/topo': 1.14.2
       '@visulima/fs': 7.0.3(ini@7.0.0)(json5@2.2.3)
       '@visulima/path': 3.1.0
       cosmiconfig: 10.0.1
@@ -2859,7 +2863,7 @@ snapshots:
       signale: 1.4.0
       stream-buffers: 3.0.3
       yaml: 2.9.1
-      yargs: 18.2.0
+      yargs: 18.2.1
     transitivePeerDependencies:
       - '@visulima/yaml'
       - ini
@@ -3413,11 +3417,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@semrel-extra/topo@1.14.1':
+  '@semrel-extra/topo@1.14.2':
     dependencies:
       fast-glob: 3.3.3
       js-yaml: 4.3.2
-      toposource: 1.2.0
+      toposource: 1.2.2
 
   '@simple-libs/stream-utils@1.2.0': {}
 
@@ -5077,7 +5081,7 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  toposource@1.2.0: {}
+  toposource@1.2.2: {}
 
   traverse@0.6.8: {}
 
@@ -5278,6 +5282,15 @@ snapshots:
       yargs-parser: 20.2.9
 
   yargs@18.2.0:
+    dependencies:
+      cliui: 9.0.1
+      escalade: 3.2.0
+      get-caller-file: 2.0.5
+      string-width: 8.3.0
+      y18n: 5.0.8
+      yargs-parser: 22.0.0
+
+  yargs@18.2.1:
     dependencies:
       cliui: 9.0.1
       escalade: 3.2.0
